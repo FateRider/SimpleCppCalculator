@@ -32,14 +32,6 @@ Result : 80
 
 ---
 
-## Files
-
-- `RParser.hpp`: Tokenizes the input string into categories.
-- `main.cpp`: Contains the core logic for parsing, postfix conversion, and evaluation.
-- `README.md`: This file.
-
----
-
 ## How to Build
 
 ```bash
